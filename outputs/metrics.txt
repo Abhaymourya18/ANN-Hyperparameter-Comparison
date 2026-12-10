@@ -1,0 +1,14 @@
+ANN HYPERPARAMETER EXPERIMENT RESULTS
+==================================================
+Best Configuration: With Dropout
+Best Test Accuracy: 97.37%
+Best Test Loss: 0.0930
+
+     Configuration  Hidden Layers      Neurons  Learning Rate  Batch Size  Dropout  Epochs Trained  Test Accuracy  Test Loss  Training Time (seconds)
+    1 Hidden Layer              1         [32]          0.001          32      0.0             100       0.964912   0.096230                13.406128
+   2 Hidden Layers              2     [64, 32]          0.001          32      0.0              57       0.947368   0.111878                 7.845490
+   3 Hidden Layers              3 [64, 32, 16]          0.001          32      0.0              43       0.956140   0.103743                 6.718281
+High Learning Rate              2     [64, 32]          0.010          32      0.0              18       0.964912   0.143956                 3.474167
+  Small Batch Size              2     [64, 32]          0.001          16      0.0              61       0.947368   0.150602                10.682525
+      With Dropout              2     [64, 32]          0.001          32      0.2              51       0.973684   0.092977                 8.447572
+  Low Neuron Count              2      [16, 8]          0.001          32      0.0              76       0.947368   0.119120                11.284299
